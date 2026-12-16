@@ -221,3 +221,4 @@ Automatizacion_diligenciamiento_formatos/
   - Cesión VIS pesos pasa a la campaña Compra de Cartera VIS 24-26: código 6077, 13,63 (con nómina 12,63).
   - Pendiente sin decidir: VIS UVR usada usa los códigos de nueva (10,13); el PDF trae 5109/5110 a 10,43.
   - ✅ Publicada en producción como versión 84 (mismo link). Commit `8df8634`, git push y clasp push hechos.
+  - 2026-12-16 (ajuste): VIS UVR vivienda usada cuota constante pasa a los códigos propios del PDF: 5109 (resto del país) y 5110 (aglomeración), 10,43 (con nómina 9,43). Capital constante usada y renovación urbana sin cambio. Publicada como versión 85.
