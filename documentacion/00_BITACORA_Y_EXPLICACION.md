@@ -213,3 +213,11 @@ Automatizacion_diligenciamiento_formatos/
   - Regla: ciudad de compra > director. COLEX no cambia (la ciudad de compra no altera gestor ni coordinador).
   - ✅ Publicada en producción como versión 82 (despliegue `AKfycbz7rvcu8...`, mismo link). Commit `6db3484`,
     clasp push hecho. `appsscript.json` subió con la config webapp (propietario, acceso dominio).
+- **2026-12-16** — Nueva norma de tasas BBVA vigente desde 11/12/2026 (`Tasas 11 Diciembre BBVA.pdf`).
+  - Subieron las tasas máximas de 54 filas: VIP/VIS pesos 16,76 (aglomeración/renovación 16,46); VIS UVR 10,13;
+    sostenible VIS UVR 8,00; No VIS pesos 18,24 y constructor individual 17,94; leasing VIS 14,00;
+    remodelación VIS pesos 15,76, No VIS pesos 17,04 y leasing 17,25; uso mixto sube igual que su línea normal.
+    Sin cambio: leasing No VIS, cesión y remodelación UVR.
+  - Cesión VIS pesos pasa a la campaña Compra de Cartera VIS 24-26: código 6077, 13,63 (con nómina 12,63).
+  - Pendiente sin decidir: VIS UVR usada usa los códigos de nueva (10,13); el PDF trae 5109/5110 a 10,43.
+  - ✅ Publicada en producción como versión 84 (mismo link). Commit `8df8634`, git push y clasp push hechos.
